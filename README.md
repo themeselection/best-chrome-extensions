@@ -160,6 +160,7 @@ Enjoy :)
 | ------ | ------------------------------------------------------ |---------------------|
 | 1 | [**UI.Vision RPA**](https://chromewebstore.google.com/detail/uivision-rpa/gcbalfbdmfieckjlnblleoemohcganoc) | Open-Source RPA and Web Automation Tools for macOS, Linux, and Windows to automate web and desktop apps. |
 | 2 | [**HubSpot’s Guide Creator**](https://www.hubspot.com/guide-creator) | Create step-by-step guides effortlessly to streamline developer onboarding and/or documentation for users. |
+| 3 | [**Fillhand: Excel to Web Form Autofill**](https://chromewebstore.google.com/detail/fillhand-excel-to-web-for/dohpinjgpccnjgmmhgggolomdmbgnkcf) | Auto-fills and submits web forms row by row from Excel (.xlsx) or CSV locally in 4 clicks without coding or macros, catching rejected rows automatically. |
 
 ### 🌐🔒 Virtual Private Network (VPN) Extensions
 ---
