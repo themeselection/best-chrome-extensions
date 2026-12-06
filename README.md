@@ -123,6 +123,7 @@ Enjoy :)
 | No | Extension | Description  |
 | ------ | ------------------------------------------------------ |---------------------|
 | 1 | [**Wappalyzer - Technology profiler**](https://chromewebstore.google.com/detail/wappalyzer-technology-pro/gppongmhjkpfnbhagpmjfkannfbllamg) | This extension is a technology profiler that shows you what websites are built with and Find out what CMS a website is using, as well as any framework, ecommerce platform, etc. |
+| 2 | [**daily.dev - Where developers discover what's next**](https://chromewebstore.google.com/detail/dailydev-where-developers/jlmpjdjjbgclbocgajdjefcidcncaied) | Turns every new tab into a personalized feed of developer news from thousands of sources, with bookmarks, comments and communities to discuss posts with developers. |
 
 ### 🛡️ Password Manager & Security
 ---
