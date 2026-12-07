@@ -160,6 +160,7 @@ Enjoy :)
 | ------ | ------------------------------------------------------ |---------------------|
 | 1 | [**UI.Vision RPA**](https://chromewebstore.google.com/detail/uivision-rpa/gcbalfbdmfieckjlnblleoemohcganoc) | Open-Source RPA and Web Automation Tools for macOS, Linux, and Windows to automate web and desktop apps. |
 | 2 | [**HubSpot’s Guide Creator**](https://www.hubspot.com/guide-creator) | Create step-by-step guides effortlessly to streamline developer onboarding and/or documentation for users. |
+| 3 | [**UnReposter - Repost Remover for TikTok**](https://chromewebstore.google.com/detail/unreposter-repost-remover/nhmpbbpmbfnllcfafikcdiheoeafooba) | Bulk-remove your TikTok reposts in a few clicks. Scan your reposted videos, review them and clean up your profile without unreposting one by one. |
 
 ### 🌐🔒 Virtual Private Network (VPN) Extensions
 ---
