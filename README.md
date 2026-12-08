@@ -247,6 +247,7 @@ Enjoy :)
 | 5 | [**Mark tab manager**](https://chrome.google.com/webstore/detail/mark-tab-manager/filgplhfalgafolkffphilkgckdgnona/) | Mark is a minimalist tab manager that organizes tabs as you browse. With Mark, tabs are automatically grouped by domain and sorted alphabetically so you can easily find them later. |
 | 6 | [**Pondr: Tab Manager & Bookmark Reminder**](https://chrome.google.com/webstore/detail/pondr-tab-manager-bookmar/dmldofeoomonpalhgkbnfckliaeghjag) | This Chrome Extension manages bookmarks and suggests you the best time to revisit them. |
 | 7 | [**TabHub: Next-generation Tab Manager**](https://chrome.google.com/webstore/detail/tabhub-next-generation-ta/lmofhhaibahhojhinmpgmifdmennlcjn) | A next-generation tab manager. Manage tabs on cloud, track browsing time efficiently and reduce browser memory usage. |
+| 8 | [**AI Chat Exporter**](https://neocortexai.in/ai-chat-exporter) | Export AI chats from ChatGPT, Claude, Gemini, and DeepSeek to PDF, Markdown, and JSON with full formatting. |
 
 <div align="right">
 
