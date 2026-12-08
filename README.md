@@ -160,6 +160,8 @@ Enjoy :)
 | ------ | ------------------------------------------------------ |---------------------|
 | 1 | [**UI.Vision RPA**](https://chromewebstore.google.com/detail/uivision-rpa/gcbalfbdmfieckjlnblleoemohcganoc) | Open-Source RPA and Web Automation Tools for macOS, Linux, and Windows to automate web and desktop apps. |
 | 2 | [**HubSpot’s Guide Creator**](https://www.hubspot.com/guide-creator) | Create step-by-step guides effortlessly to streamline developer onboarding and/or documentation for users. |
+| 3 | [**PodProfit & Resize Guard — Etsy & POD Toolkit**](https://chromewebstore.google.com/detail/eenoeaknlidiefhnhkejkbecoekdgooe) | Privacy-first Etsy and print-on-demand profit calculator, local 300-DPI PNG resizer, and trademark checker that runs inside Chrome with zero cloud uploads. |
+
 
 ### 🌐🔒 Virtual Private Network (VPN) Extensions
 ---
