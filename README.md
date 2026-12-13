@@ -160,6 +160,7 @@ Enjoy :)
 | ------ | ------------------------------------------------------ |---------------------|
 | 1 | [**UI.Vision RPA**](https://chromewebstore.google.com/detail/uivision-rpa/gcbalfbdmfieckjlnblleoemohcganoc) | Open-Source RPA and Web Automation Tools for macOS, Linux, and Windows to automate web and desktop apps. |
 | 2 | [**HubSpot’s Guide Creator**](https://www.hubspot.com/guide-creator) | Create step-by-step guides effortlessly to streamline developer onboarding and/or documentation for users. |
+| 3 | [**FB Bulk Unfriend Helper**](https://github.com/shindepankaj/FB-Bulk-Unfriend) | Adds selection checkboxes and a floating control panel onto your Facebook Friends page so you can select and batch-remove multiple friends in one run. |
 
 ### 🌐🔒 Virtual Private Network (VPN) Extensions
 ---
