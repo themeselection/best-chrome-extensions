@@ -160,6 +160,7 @@ Enjoy :)
 | ------ | ------------------------------------------------------ |---------------------|
 | 1 | [**UI.Vision RPA**](https://chromewebstore.google.com/detail/uivision-rpa/gcbalfbdmfieckjlnblleoemohcganoc) | Open-Source RPA and Web Automation Tools for macOS, Linux, and Windows to automate web and desktop apps. |
 | 2 | [**HubSpot’s Guide Creator**](https://www.hubspot.com/guide-creator) | Create step-by-step guides effortlessly to streamline developer onboarding and/or documentation for users. |
+| 3 | [**CAMTrueUp — Commercial Lease CAM & NNN Reconciliation**](https://chromewebstore.google.com/detail/camtrueup/gabapemafkkchdgkajbphldamjkongco) | Offline Chrome extension turning QuickBooks, Xero, AppFolio, and Buildium GL CSVs into 62-formula Excel CAM reconciliations and tenant overcharge audit packs. |
 
 ### 🌐🔒 Virtual Private Network (VPN) Extensions
 ---
