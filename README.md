@@ -160,6 +160,7 @@ Enjoy :)
 | ------ | ------------------------------------------------------ |---------------------|
 | 1 | [**UI.Vision RPA**](https://chromewebstore.google.com/detail/uivision-rpa/gcbalfbdmfieckjlnblleoemohcganoc) | Open-Source RPA and Web Automation Tools for macOS, Linux, and Windows to automate web and desktop apps. |
 | 2 | [**HubSpot’s Guide Creator**](https://www.hubspot.com/guide-creator) | Create step-by-step guides effortlessly to streamline developer onboarding and/or documentation for users. |
+| 3 | [**PayoutZero — E-Commerce Payouts to QuickBooks / Xero**](https://chromewebstore.google.com/detail/payoutzero/illgecmimhijlcehbhaoonegpdojimbo) | Offline Chrome extension converting Etsy, Shopify, Amazon, and Stripe CSV payouts into balanced QuickBooks Online and Xero journals plus 1099-K tax workbooks. |
 
 ### 🌐🔒 Virtual Private Network (VPN) Extensions
 ---
