@@ -86,6 +86,7 @@ Enjoy :)
 | 9 | [**WAVE Evaluation Tool**](https://chromewebstore.google.com/detail/wave-evaluation-tool/jbbplnpkjmmeebjpijfedlgcdilocofh) | Evaluate web accessibility within your browser. |
 | 10 | [**Yet Another REST Client**](https://chromewebstore.google.com/detail/yet-another-rest-client/ehafadccdcdedbhcbddihehiodgcddpl) | Easy-to-use REST Client to develop, test, and debug RESTful APIs. |
 | 11 | [**BugBug Automation Testing**](https://chromewebstore.google.com/detail/bugbug-automation-testing/oiedehaafceacbnnmindilfblafincjb) | A codeless test automation tool designed for SaaS teams to automate E2E testing of web apps and websites. |
+| 12 | [**Agent Inspecto**](https://chromewebstore.google.com/detail/agent-inspecto/mmfebhmecbbeffoceapebbaifmgclgci) | Let an AI agent inspect and act in a Chrome tab you explicitly arm: network, console, storage, HAR and interception via local REST or MCP. |
 
 <div align="right">
 
