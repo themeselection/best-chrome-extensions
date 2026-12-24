@@ -160,6 +160,7 @@ Enjoy :)
 | ------ | ------------------------------------------------------ |---------------------|
 | 1 | [**UI.Vision RPA**](https://chromewebstore.google.com/detail/uivision-rpa/gcbalfbdmfieckjlnblleoemohcganoc) | Open-Source RPA and Web Automation Tools for macOS, Linux, and Windows to automate web and desktop apps. |
 | 2 | [**HubSpot’s Guide Creator**](https://www.hubspot.com/guide-creator) | Create step-by-step guides effortlessly to streamline developer onboarding and/or documentation for users. |
+| 3 | [**Playlist Exporter for YouTube: CSV, JSON, TXT**](https://chromewebstore.google.com/detail/lmmnokoophoddddlkpkmjlojlnlnipja) | Free extension that exports a whole YouTube playlist to CSV, JSON or a TXT list of links, scrolling long playlists automatically and running locally. |
 
 ### 🌐🔒 Virtual Private Network (VPN) Extensions
 ---
