@@ -160,6 +160,7 @@ Enjoy :)
 | ------ | ------------------------------------------------------ |---------------------|
 | 1 | [**UI.Vision RPA**](https://chromewebstore.google.com/detail/uivision-rpa/gcbalfbdmfieckjlnblleoemohcganoc) | Open-Source RPA and Web Automation Tools for macOS, Linux, and Windows to automate web and desktop apps. |
 | 2 | [**HubSpot’s Guide Creator**](https://www.hubspot.com/guide-creator) | Create step-by-step guides effortlessly to streamline developer onboarding and/or documentation for users. |
+| 3 | [**Watch Later Cleaner for YouTube: backup & bulk remove**](https://chromewebstore.google.com/detail/ekgnbklljchnfllchaaanbfkfpophehd) | Free extension that backs up YouTube Watch Later to CSV, then bulk removes all, watched, unavailable or the first N videos, running locally in the browser. |
 
 ### 🌐🔒 Virtual Private Network (VPN) Extensions
 ---
