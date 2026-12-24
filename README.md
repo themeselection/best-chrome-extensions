@@ -360,6 +360,8 @@ Enjoy :)
 | 13 | [**ChatGPT Widescreen Mode**](https://chromewebstore.google.com/detail/chatgpt-widescreen-mode/jgnjpnmofkalfliddjelaciggjgnphgm) | Adds Widescreen + Fullscreen modes to [chatgpt.com](https://chatgpt.com) + [perplexity.ai](https://perplexity.ai) + [poe.com](https://poe.com) to enhance viewing and reduce scrolling. |
 | 14 | [**onUI**](https://chromewebstore.google.com/detail/onui/logpkalmdihdklbbcnhoanfddlcnbgmh) | Open-source browser extension for annotation-first UI pair programming with AI agents. Annotate, draw, and capture UI context from any webpage. Includes local MCP server for Claude Code, Cursor, and Windsurf integration. [GitHub](https://github.com/onllm-dev/onUI) |
 
+| 15 | [**SiloVault — AI Chat Organizer & Exporter**](https://chromewebstore.google.com/detail/ibfofibglhdeahipmglcjdapkhdnpcgc) | 100% local Chrome extension to organize ChatGPT, Claude, and Gemini chats into folders, bookmark prompts, and export full threads to Markdown, PDF, Word, or Excel. |
+
 <div align="right">
 
 [**Top 🔼**](https://github.com/themeselection/best-chrome-extensions#table-of-contents)
