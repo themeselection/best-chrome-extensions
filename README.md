@@ -160,6 +160,7 @@ Enjoy :)
 | ------ | ------------------------------------------------------ |---------------------|
 | 1 | [**UI.Vision RPA**](https://chromewebstore.google.com/detail/uivision-rpa/gcbalfbdmfieckjlnblleoemohcganoc) | Open-Source RPA and Web Automation Tools for macOS, Linux, and Windows to automate web and desktop apps. |
 | 2 | [**HubSpot’s Guide Creator**](https://www.hubspot.com/guide-creator) | Create step-by-step guides effortlessly to streamline developer onboarding and/or documentation for users. |
+| 3 | [**WA Folders: WhatsApp Web Folders, Labels, Search, Export & Reminders**](https://chromewebstore.google.com/detail/hahfpdlfieloofgjhanljbbnakinfhil) | Adds folder tabs and color labels to WhatsApp Web, plus search, chat export and follow-up reminders. Free plan: 10 folders and 10 exports a day. Pro is US$4.99 once. |
 
 ### 🌐🔒 Virtual Private Network (VPN) Extensions
 ---
