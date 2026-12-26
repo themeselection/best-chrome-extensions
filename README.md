@@ -160,6 +160,7 @@ Enjoy :)
 | ------ | ------------------------------------------------------ |---------------------|
 | 1 | [**UI.Vision RPA**](https://chromewebstore.google.com/detail/uivision-rpa/gcbalfbdmfieckjlnblleoemohcganoc) | Open-Source RPA and Web Automation Tools for macOS, Linux, and Windows to automate web and desktop apps. |
 | 2 | [**HubSpot’s Guide Creator**](https://www.hubspot.com/guide-creator) | Create step-by-step guides effortlessly to streamline developer onboarding and/or documentation for users. |
+| 3 | [**Add to Calendar**](https://chromewebstore.google.com/detail/add-to-calendar/mhdojfnnafncbfaeepfbijinpbkdeaif) | Fills in the title, date, time, place and time zone of an event from the page you are on, then saves it to Google Calendar or an .ics file. Free for 5 adds a month. |
 
 ### 🌐🔒 Virtual Private Network (VPN) Extensions
 ---
