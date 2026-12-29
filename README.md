@@ -160,6 +160,7 @@ Enjoy :)
 | ------ | ------------------------------------------------------ |---------------------|
 | 1 | [**UI.Vision RPA**](https://chromewebstore.google.com/detail/uivision-rpa/gcbalfbdmfieckjlnblleoemohcganoc) | Open-Source RPA and Web Automation Tools for macOS, Linux, and Windows to automate web and desktop apps. |
 | 2 | [**HubSpot’s Guide Creator**](https://www.hubspot.com/guide-creator) | Create step-by-step guides effortlessly to streamline developer onboarding and/or documentation for users. |
+| 3 | [**Coupang Purchase & VAT Receipt Reconciler**](https://chromewebstore.google.com/detail/ogakjogenpophdfifgppijpebigeoinb) | 100% browser-local Coupang purchase & VAT receipt reconciler: deduplicates split deliveries, tracks net card spend, and exports 4-sheet Hometax Excel. |
 
 ### 🌐🔒 Virtual Private Network (VPN) Extensions
 ---
