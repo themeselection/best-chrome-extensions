@@ -267,6 +267,7 @@ Enjoy :)
 | 8 | [**Web Paint Tool - draw online**](https://chrome.google.com/webstore/detail/web-paint-tool-draw-onlin/iklgljbighkgbjoecoddejooldolenbj) | Draw rectangles, circles, lines, and other shapes or add text on any web pages, then make a screenshot of the result. |
 | 9 | [**Screen Capture, Screenshot, Annotations**](https://chrome.google.com/webstore/detail/screen-capture-screenshot/bmkgbgkneealfabgnjfeljaiegpginpl) | Get more out of your screen captures! The best screen recorder and screen capture & screenshot tool to record the screen. |
 | 10 | [**FileShot – Screenshot & Encrypted File Sharing**](https://chromewebstore.google.com/detail/ppbbdbmpeckkimfplcgodkeejmjakjik) | Capture and securely share screenshots or files with AES-256-GCM browser-side encryption. Zero-knowledge: decryption key stays in the URL, never sent to the server. |
+| 11 | [**FreeAIClipping — Instant HTML5 Video Frame Capture**](https://chromewebstore.google.com/detail/mnppbcchlcdnndieicjgammhjnebbkfa) | Official Chrome Web Store & [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/freeaiclipping/) verified extension for one-click clean HTML5 video frame capture (PNG/JPG, no player controls, zero uploads) with quick access to browser-local video clipping, SRT captioning, and thumbnail tools at [freeaiclipping.net/chrome-extension](https://freeaiclipping.net/chrome-extension). |
 
 <div align="right">
 
